@@ -1,0 +1,21 @@
+# Large dataset files (not tracked in git)
+Dataset/
+Clean_Dataset/train/windows.npy
+Clean_Dataset/val/windows.npy
+Clean_Dataset/test/windows.npy
+
+# OS files
+.DS_Store
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Word temp files
+~$*
+~WRL*.tmp
+
+# Backup / legacy files
+Final_Project_original_colab.ipynb
+Dataset & other materials/

@@ -1,0 +1,56 @@
+{
+  "train_pieces": [
+    "K515",
+    "Pavane",
+    "Hark",
+    "Nocturne",
+    "Sonata",
+    "Jupiter",
+    "King",
+    "Spring",
+    "Fugue"
+  ],
+  "val_pieces": [
+    "Rondeau",
+    "Pirates"
+  ],
+  "test_pieces": [
+    "Jerusalem",
+    "Jesus"
+  ],
+  "train_tracks": [
+    "Jupiter_01_vn1",
+    "Sonata_02_vn1",
+    "Sonata_02_vn2",
+    "Spring_08_vn2",
+    "Hark_13_vn1",
+    "Hark_13_vn2",
+    "Nocturne_17_vn1",
+    "Nocturne_18_vn1",
+    "Pavane_19_vn2",
+    "Pavane_20_vn2",
+    "King_26_vn1",
+    "King_26_vn2",
+    "King_27_vn1"
+  ],
+  "val_tracks": [
+    "Pirates_24_vn1",
+    "Pirates_24_vn2",
+    "Pirates_25_vn1",
+    "Pirates_25_vn2",
+    "Rondeau_35_vn1"
+  ],
+  "test_tracks": [
+    "Jesus_09_vn2"
+  ],
+  "n_mels": 128,
+  "window_frames": 64,
+  "hop_length": 160,
+  "sample_rate": 16000,
+  "midi_min": 55,
+  "midi_max": 96,
+  "num_pitch_classes": 42,
+  "n_harmonics": 12,
+  "norm_mean": -64.46187837330288,
+  "norm_std": 16.970072052035125
+}

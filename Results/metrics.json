@@ -1,0 +1,9 @@
+{
+  "test_accuracy": 94.76644471347862,
+  "voicing_accuracy": 96.34155569007264,
+  "voicing_f1": 97.86968430792278,
+  "log_spectral_distance": 4.874281009003752,
+  "spectral_convergence": 0.8419097037295199,
+  "best_epoch": 25,
+  "best_val_loss": 0.08608817477118526
+}
